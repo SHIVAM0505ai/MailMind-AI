@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+oauth_state.json
+oauth_state.txt
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
